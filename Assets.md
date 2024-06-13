@@ -32,6 +32,32 @@ Below is a collection of the assets we have purchased
 
 [POLY - Houses](https://www.animpic.studio/product-page/poly-houses)
 
+[Eldamar - Low Poly Planets Pack](https://eldamar-studio.com/product/low-poly-planets-pack/)
+
+Eldamar - Survival Low Poly Pack
+
+Eldamar - Low Poly Interior Pack
+
+Eldamar - Winter Environment Low Poly Pack
+
+Eldamar - Fantasy Low Poly Pack
+
+Eldamar - Forest Low Poly Pack
+
+Eldamar - Low Poly Sci-Fi Pack
+
+Eldamar - Post Apocalyptic Low Poly Pack
+
+Eldamar - Futuristic Low Poly Pack
+
+Eldamar - Western Low Poly Pack
+
+Eldamar - Low Poly Terrain Pack
+
+Eldamar - Horror Low Poly Pack
+
+Eldamar - Low Poly Modular City Pack
+
 ## Weapons/Equipment
 [POLY - Mega Weapons Kit](https://www.animpic.studio/product-page/poly-mega-weapons-kit-modular)
 
@@ -43,9 +69,19 @@ Below is a collection of the assets we have purchased
 
 [POLY - Lite Survival Collection](https://www.animpic.studio/product-page/poly-lite-survival-colection)
 
+[Eldamar - Sci-Fi Weapons Low Poly Pack](https://eldamar-studio.com/product/sci-fi-weapons-low-poly-pack/)
+
+Eldamar - Food Low Poly Pack
+
+Eldamar - Pirate Low Poly Pack
+
 ## Vehicles
 
 [POLY - Survival Vehicles Modular](https://www.animpic.studio/product-page/poly-survival-vehicles-kit)
+
+Eldamar - Vehicles Low Poly Pack
+
+Eldamar - War Low Poly Pack
 
 # Textures/Materials
 [PBR Seamless Textures Pack 2022](https://matthornb.itch.io/pbr-seamless-textures-pack-2022) - Seamless tiling texture image maps based off of original real world photography sources and edited for seamlessness and packaged along with any relevant PBR maps
@@ -53,4 +89,4 @@ Below is a collection of the assets we have purchased
 [Unity Shader And Materials Pack URP - Vol 1](https://stellarnightmare.itch.io/unity-shader-pack) - Simple Shaders With Easy Use So You Can Adapt It To Your Projects Needs 
 
 # UI
-
+UI sprites and textures
