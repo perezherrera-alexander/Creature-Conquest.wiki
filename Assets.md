@@ -32,17 +32,19 @@ Below is a collection of the assets we have purchased
 
 [POLY - Houses](https://www.animpic.studio/product-page/poly-houses)
 
-Eldamar - Low Poly Planets Pack
+[Eldamar - Forest Low Poly Pack](https://eldamar-studio.com/product/forest-low-poly-pack/)
+
+[Eldamar - Low Poly Modular City Pack](https://eldamar-studio.com/product/low-poly-modular-city-pack/)
 
 [Eldamar - Survival Low Poly Pack](https://eldamar-studio.com/product/survival-low-poly-pack/)
 
-Eldamar - Low Poly Interior Pack
-
 [Eldamar - Winter Environment Low Poly Pack](https://eldamar-studio.com/product/winter-environment-low-poly-pack/)
 
-Eldamar - Fantasy Low Poly Pack
+Eldamar - Low Poly Planets Pack
 
-[Eldamar - Forest Low Poly Pack](https://eldamar-studio.com/product/forest-low-poly-pack/)
+Eldamar - Low Poly Interior Pack
+
+Eldamar - Fantasy Low Poly Pack
 
 Eldamar - Low Poly Sci-Fi Pack
 
@@ -55,8 +57,6 @@ Eldamar - Western Low Poly Pack
 Eldamar - Low Poly Terrain Pack
 
 Eldamar - Horror Low Poly Pack
-
-[Eldamar - Low Poly Modular City Pack](https://eldamar-studio.com/product/low-poly-modular-city-pack/)
 
 ## Weapons/Equipment
 [POLY - Mega Weapons Kit](https://www.animpic.studio/product-page/poly-mega-weapons-kit-modular)
