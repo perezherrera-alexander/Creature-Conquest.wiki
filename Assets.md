@@ -6,7 +6,7 @@ Below is a collection of the assets we have purchased
 ## Environment
 [Ruins Adventure Environment](https://carthagea.itch.io/ruins-adventure-environement) - Zelda BOTW-esque environment assets
 
-[Stylized Tree Pack Vol 1](https://stellarnightmare.itch.io/low-poly-tree-pack) - A Simple low poly pine tree pack for use in any game engine. Includes 16 high detail models. And 16 low detail models.
+[Stylized Tree Pack - Vol 1](https://stellarnightmare.itch.io/low-poly-tree-pack) - A Simple low poly pine tree pack for use in any game engine. Includes 16 high detail models. And 16 low detail models.
 
 [POLY - Megapolis City Pack](https://www.animpic.studio/product-page/poly-megapolis-city-pack)
 
@@ -48,9 +48,9 @@ Below is a collection of the assets we have purchased
 [POLY - Survival Vehicles Modular](https://www.animpic.studio/product-page/poly-survival-vehicles-kit)
 
 # Textures/Materials
-PBR Seamless Textures Pack 2022 - Seamless tiling texture image maps based off of original real world photography sources and edited for seamlessness and packaged along with any relevant PBR maps
+[PBR Seamless Textures Pack 2022](https://matthornb.itch.io/pbr-seamless-textures-pack-2022) - Seamless tiling texture image maps based off of original real world photography sources and edited for seamlessness and packaged along with any relevant PBR maps
 
-Unity Shader And Materials Pack URP Vol 1 - Simple Shaders With Easy Use So You Can Adapt It To Your Projects Needs 
+[Unity Shader And Materials Pack URP - Vol 1](https://stellarnightmare.itch.io/unity-shader-pack) - Simple Shaders With Easy Use So You Can Adapt It To Your Projects Needs 
 
 # UI
 
