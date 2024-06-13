@@ -56,7 +56,7 @@ Eldamar - Low Poly Terrain Pack
 
 Eldamar - Horror Low Poly Pack
 
-Eldamar - Low Poly Modular City Pack
+[Eldamar - Low Poly Modular City Pack](https://eldamar-studio.com/product/low-poly-modular-city-pack/)
 
 ## Weapons/Equipment
 [POLY - Mega Weapons Kit](https://www.animpic.studio/product-page/poly-mega-weapons-kit-modular)
