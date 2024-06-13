@@ -1,0 +1,1 @@
+Below is a collection of the assets we have purchased
