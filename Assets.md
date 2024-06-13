@@ -32,17 +32,17 @@ Below is a collection of the assets we have purchased
 
 [POLY - Houses](https://www.animpic.studio/product-page/poly-houses)
 
-[Eldamar - Low Poly Planets Pack](https://eldamar-studio.com/product/low-poly-planets-pack/)
+Eldamar - Low Poly Planets Pack
 
-Eldamar - Survival Low Poly Pack
+[Eldamar - Survival Low Poly Pack](https://eldamar-studio.com/product/survival-low-poly-pack/)
 
 Eldamar - Low Poly Interior Pack
 
-Eldamar - Winter Environment Low Poly Pack
+[Eldamar - Winter Environment Low Poly Pack](https://eldamar-studio.com/product/winter-environment-low-poly-pack/)
 
 Eldamar - Fantasy Low Poly Pack
 
-Eldamar - Forest Low Poly Pack
+[Eldamar - Forest Low Poly Pack](https://eldamar-studio.com/product/forest-low-poly-pack/)
 
 Eldamar - Low Poly Sci-Fi Pack
 
