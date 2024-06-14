@@ -2,7 +2,7 @@ Below is a collection of the assets we have purchased
 
 # 3D Models
 ## Creatures
-[9t5 Low Poly Insects 2 Low-poly 3D model](https://www.cgtrader.com/3d-models/animals/insect/9t5-low-poly-insects-2) - 10 unique low poly insects (Beetle, Centipede, Flea, Grasshopper, Mantis, Larvae, Mosquito, Moth, Stag Beetle, Stick Bug)
+[[9t5 Low Poly Insects 2 Low-poly|9t5 Low Poly Insects 2 Low-poly 3D model]] - 10 unique low poly insects
 ## Environment
 [Ruins Adventure Environment](https://carthagea.itch.io/ruins-adventure-environement) - Zelda BOTW-esque environment assets
 
