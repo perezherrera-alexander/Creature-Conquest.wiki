@@ -1,8 +1,9 @@
 Below is a collection of the assets we have purchased
 
 # 3D Models
-## Creatures
+## Creatures/Characters
 [[9t5 Low Poly Insects 2 Low-poly|Low Poly Insects 2 Low‐poly 3D model]] - 10 unique low poly insects
+
 ## Environment
 [[Ruins Adventure Environment|Ruins Adventure Environment]] - Zelda BOTW-esque environment assets
 
@@ -87,6 +88,9 @@ Eldamar - War Low Poly Pack
 [[PBR Seamless Textures Pack 2022|PBR Seamless Textures Pack 2022]] - Seamless tiling texture image maps based off of original real world photography sources and edited for seamlessness and packaged along with any relevant PBR maps
 
 [[Unity Shader And Materials Pack URP - Vol 1|Unity Shader And Materials Pack URP ‐ Vol 1]] - Simple Shaders With Easy Use So You Can Adapt It To Your Projects Needs 
+
+# Source Code
+[[FPS Shooter Controller|FPS Shooter Controller]] - Unity source code for an FPS controller
 
 # UI
 UI sprites and textures
