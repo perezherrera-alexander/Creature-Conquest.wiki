@@ -93,6 +93,6 @@ Eldamar - War Low Poly Pack
 [[FPS Shooter Controller|FPS Shooter Controller]] - Unity source code for an FPS controller
 
 # UI
-[[Xbox Buttons|Xbox Buttons]]
+[[Xbox Buttons|Xbox Buttons]] - A collection of GUI button prompt elements specifically for XBOX Controllers
 
-[[PS4 Buttons|PS4 Buttons]]
+[[PS4 Buttons|PS4 Buttons]] - A collection of GUI button prompt elements specifically for PS4 controllers
