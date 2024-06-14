@@ -1,4 +1,4 @@
-Below is a collection of the assets we have purchased
+Below is a collection of the assets we have purchased. Click on an asset to see an image, description, and download link.
 
 # 3D Models
 ## Creatures/Characters
