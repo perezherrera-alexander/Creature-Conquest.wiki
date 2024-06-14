@@ -4,7 +4,7 @@ Below is a collection of the assets we have purchased
 ## Creatures
 [[9t5 Low Poly Insects 2 Low-poly|Low Poly Insects 2 Low‐poly 3D model]] - 10 unique low poly insects
 ## Environment
-[Ruins Adventure Environment](https://carthagea.itch.io/ruins-adventure-environement) - Zelda BOTW-esque environment assets
+[[Ruins Adventure Environment|Ruins Adventure Environment]] - Zelda BOTW-esque environment assets
 
 [Stylized Tree Pack - Vol 1](https://stellarnightmare.itch.io/low-poly-tree-pack) - A Simple low poly pine tree pack for use in any game engine. Includes 16 high detail models. And 16 low detail models.
 
