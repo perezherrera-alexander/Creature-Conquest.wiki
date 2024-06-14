@@ -86,7 +86,7 @@ Eldamar - War Low Poly Pack
 # Textures/Materials
 [[PBR Seamless Textures Pack 2022|PBR Seamless Textures Pack 2022]] - Seamless tiling texture image maps based off of original real world photography sources and edited for seamlessness and packaged along with any relevant PBR maps
 
-[[Unity Shader And Materials Pack URP - Vol 1|Unity Shader And Materials Pack URP - Vol 1]] - Simple Shaders With Easy Use So You Can Adapt It To Your Projects Needs 
+[[Unity Shader And Materials Pack URP - Vol 1|Unity Shader And Materials Pack URP ‐ Vol 1]] - Simple Shaders With Easy Use So You Can Adapt It To Your Projects Needs 
 
 # UI
 UI sprites and textures
